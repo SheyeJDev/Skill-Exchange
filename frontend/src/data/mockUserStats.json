@@ -1,0 +1,52 @@
+
+[
+    {
+      "id": "1",
+      "username": "Ava",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "xp": 2450,
+      "level": 12,
+      "streak": 7,
+      "badges": [
+        {
+          "id": "b1",
+          "name": "Starter",
+          "description": "Completed first lesson",
+          "icon": "🚀",
+          "unlocked": true
+        },
+        {
+          "id": "b2",
+          "name": "Consistency",
+          "description": "7-day streak",
+          "icon": "🔥",
+          "unlocked": true
+        },
+        {
+          "id": "b3",
+          "name": "Mastermind",
+          "description": "Reach Level 20",
+          "icon": "🧠",
+          "unlocked": false
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "username": "Leo",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "xp": 1980,
+      "level": 10,
+      "streak": 5,
+      "badges": []
+    },
+    {
+      "id": "3",
+      "username": "Mia",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "xp": 1720,
+      "level": 9,
+      "streak": 3,
+      "badges": []
+    }
+  ]
